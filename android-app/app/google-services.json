@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "801989756631",
+    "project_id": "sun-city-bs",
+    "storage_bucket": "sun-city-bs.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801989756631:android:7ea33ddd4dfd5e035bd292",
+        "android_client_info": {
+          "package_name": "bs.suncity"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8ewrtl0XvCQu74hDIjVnY6B2uX0NN-Dc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
