@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sun City • BS World Hub</title>
+  <style>
+    :root { --bg:#0b1220; --panel:#121c33; --accent:#22c55e; --gold:#f59e0b; --text:#e2e8f0; }
+    * { box-sizing:border-box; font-family:system-ui,sans-serif; }
+    body { margin:0; background:var(--bg); color:var(--text); }
+    header { display:flex; justify-content:space-between; align-items:center; padding:12px 16px; background:var(--panel); border-bottom:1px solid #1e293b; }
+    .hud { display:flex; gap:10px; font-size:13px; }
+    .pill { background:#0f172a; padding:6px 10px; border-radius:999px; border:1px solid #334155; }
+    .ticker { background:#0f172a; padding:8px 16px; font-size:13px; color:#86efac; border-bottom:1px solid #1e293b; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+    .layout { display:grid; grid-template-columns:1fr; gap:12px; padding:12px; }
+    .map-card { position:relative; min-height:360px; border-radius:16px; overflow:hidden; border:1px solid #334155; background:radial-gradient(circle at 50% 45%, #1d4ed8 0%, #0f172a 70%); padding:16px; }
+    .master-node { display:inline-block; padding:14px 18px; border-radius:16px; background:rgba(34,197,94,0.18); border:2px solid var(--accent); margin-bottom:12px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:8px; max-height:240px; overflow:auto; }
+    .node { background:rgba(15,23,42,0.85); border:1px solid #334155; border-radius:12px; padding:10px; font-size:12px; cursor:pointer; }
+    .node:hover { border-color:var(--gold); }
+    .sheet { background:var(--panel); border:1px solid #334155; border-radius:16px; padding:14px; }
+    .actions { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    button { background:#1e293b; color:var(--text); border:1px solid #475569; padding:8px 12px; border-radius:10px; cursor:pointer; }
+    button.primary { background:var(--accent); color:#052e16; font-weight:700; border:none; }
+    nav { position:sticky; bottom:0; display:grid; grid-template-columns:repeat(4,1fr); background:var(--panel); border-top:1px solid #334155; }
+    nav button { border-radius:0; border:none; padding:12px 6px; background:transparent; }
+  </style>
+</head>
+<body>
+  <header>
+    <strong>Sun City • BS</strong>
+    <div class="hud">
+      <span class="pill" id="choc">🍫 0</span>
+      <span class="pill" id="scu">💠 1000 SCU</span>
+      <span class="pill" id="score">⭐ Score 10</span>
+    </div>
+  </header>
+  <div class="ticker" id="ticker">লাইভ আপডেট: Sun City • BS মাস্টার কন্ট্রোল সক্রিয় • ৫০টি আন্তর্জাতিক রাষ্ট্র সংযুক্ত</div>
+  <div class="layout">
+    <section class="map-card">
+      <div class="master-node" id="masterCard">লোড হচ্ছে...</div>
+      <div class="grid" id="nationsGrid"></div>
+    </section>
+    <section class="sheet" id="detailSheet">
+      <div id="detailTitle">একটি রাষ্ট্র নির্বাচন করুন</div>
+      <div id="detailMeta" style="font-size:13px;color:#cbd5e1;margin-top:6px;"></div>
+      <div class="actions">
+        <button onclick="requestProject('গাছ লাগানো')">🌱 গাছ লাগান</button>
+        <button onclick="requestProject('গাছ কাটা')">🪓 গাছ কাটার অনুরোধ</button>
+        <button onclick="requestProject('দোকান/দপ্তর')">🏬 দোকান ও দপ্তর</button>
+        <button onclick="requestProject('পদ আবেদন')">🏛️ পদ আবেদন</button>
+      </div>
+      <div id="statusMsg" style="margin-top:10px;font-size:13px;color:#fde68a;"></div>
+    </section>
+  </div>
+  <nav>
+    <button onclick="setTab('map')">🗺️ ম্যাপ</button>
+    <button onclick="setTab('offices')">🏢 দপ্তর</button>
+    <button onclick="setTab('vehicles')">🚢 যানবাহন</button>
+    <button class="primary" onclick="watchAd()">🎬 অ্যাড (+১ 🍫)</button>
+  </nav>
+  <script>
+    const state = { choco: 0, score: 10, nations: [], layers: {}, selected: null };
+    async function init() {
+      try {
+        const [nRes, lRes] = await Promise.all([fetch('nations.json'), fetch('map_layers.json')]);
+        state.nations = (await nRes.json()).nations || [];
+        state.layers = (await lRes.json()).layers || {};
+      } catch (e) {
+        state.nations = [{ id:'bs-01', name:'Sun City • BS', isMasterControl:true, modernityLevel:100, specialty:'কেন্দ্রীয় কন্ট্রোল' }];
+      }
+      render();
+    }
+    function renderHud() {
+      document.getElementById('choc').textContent = `🍫 ${state.choco}`;
+      document.getElementById('score').textContent = `⭐ Score ${state.score}`;
+    }
+    function selectNation(n) {
+      state.selected = n;
+      const layer = state.layers[n.id] || {};
+      document.getElementById('detailTitle').textContent = `${n.name} (${n.nameBn || 'মাস্টার'})`;
+      document.getElementById('detailMeta').textContent =
+        `বিশেষত্ব: ${n.specialty} • আধুনিকতা: ${n.modernityLevel}% • সেতু: ${(layer.bridges||[]).length} • যান: ${(layer.vessels||[]).length} • দোকান: ${(layer.shops||[]).length}`;
+    }
+    function render() {
+      renderHud();
+      const master = state.nations.find(n => n.isMasterControl) || state.nations[0];
+      if (master) {
+        document.getElementById('masterCard').innerHTML = `<strong>👑 ${master.name} (Rank #1)</strong><br><small>${master.specialty}</small>`;
+        document.getElementById('masterCard').onclick = () => selectNation(master);
+        if (!state.selected) selectNation(master);
+      }
+      const grid = document.getElementById('nationsGrid');
+      grid.innerHTML = '';
+      state.nations.filter(n => !n.isMasterControl).forEach(n => {
+        const el = document.createElement('div');
+        el.className = 'node';
+        el.innerHTML = `<strong>#${n.rank} ${n.nameBn || n.name}</strong><br><small>${n.specialty}</small>`;
+        el.onclick = () => selectNation(n);
+        grid.appendChild(el);
+      });
+    }
+    function requestProject(type) {
+      const target = state.selected ? state.selected.name : 'Sun City • BS';
+      document.getElementById('statusMsg').textContent = `✔ "${type}" অনুরোধ পেন্ডিং কাতারে পাঠানো হয়েছে (${target}) — মাস্টার অনুমোদন প্রয়োজন।`;
+    }
+    function watchAd() {
+      state.choco += 1;
+      state.score += 1;
+      renderHud();
+      document.getElementById('ticker').textContent = 'লাইভ আপডেট: পূর্ণ অ্যাড সম্পন্ন হয়েছে • ১টি চকলেট কয়েন যুক্ত (সার্ভার যাচাইয়ের সাথে যুক্ত করুন)।';
+    }
+    function setTab(tab) {
+      document.getElementById('statusMsg').textContent = `সক্রিয় সেকশন: ${tab} (ইউনিয়ন → থানা → রাষ্ট্র স্তর)।`;
+    }
+    init();
+  </script>
+</body>
+</html>
