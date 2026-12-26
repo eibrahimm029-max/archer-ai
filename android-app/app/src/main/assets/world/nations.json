@@ -1,0 +1,819 @@
+{
+  "nations": [
+    {
+      "id": "bs-01",
+      "rank": 1,
+      "name": "Sun City • BS",
+      "code": "BS",
+      "isMasterControl": true,
+      "modernityLevel": 100,
+      "sizeMultiplier": 3.0,
+      "specialty": "কেন্দ্রীয় কন্ট্রোল, আন্তর্জাতিক সদর দপ্তর, মেট্রো-বন্দর ও স্মার্ট সিটি",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-02",
+      "rank": 2,
+      "name": "Aronia",
+      "nameBn": "অ্যারোনিয়া",
+      "code": "N02",
+      "isMasterControl": false,
+      "modernityLevel": 57,
+      "sizeMultiplier": 1.0,
+      "specialty": "সবুজ কৃষি ও চা-বাগান",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-03",
+      "rank": 3,
+      "name": "Velora",
+      "nameBn": "ভেলোরা",
+      "code": "N03",
+      "isMasterControl": false,
+      "modernityLevel": 58,
+      "sizeMultiplier": 1.0,
+      "specialty": "উপকূলীয় মৎস্য ও বন্দর",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-04",
+      "rank": 4,
+      "name": "Surjadesh",
+      "nameBn": "সূর্যদেশ",
+      "code": "N04",
+      "isMasterControl": false,
+      "modernityLevel": 59,
+      "sizeMultiplier": 1.0,
+      "specialty": "সৌরশক্তি গ্রিড",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-05",
+      "rank": 5,
+      "name": "Maridia",
+      "nameBn": "মারিদিয়া",
+      "code": "N05",
+      "isMasterControl": false,
+      "modernityLevel": 60,
+      "sizeMultiplier": 1.0,
+      "specialty": "মুক্তা ও সামুদ্রিক বাণিজ্য",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-06",
+      "rank": 6,
+      "name": "Koralis",
+      "nameBn": "কোরালিস",
+      "code": "N06",
+      "isMasterControl": false,
+      "modernityLevel": 61,
+      "sizeMultiplier": 1.0,
+      "specialty": "প্রবাল গবেষণা ও পর্যটন",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-07",
+      "rank": 7,
+      "name": "Nuvora",
+      "nameBn": "নুভোরা",
+      "code": "N07",
+      "isMasterControl": false,
+      "modernityLevel": 62,
+      "sizeMultiplier": 1.0,
+      "specialty": "আকাশপথ ও এভিয়েশন হাব",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-08",
+      "rank": 8,
+      "name": "Talanor",
+      "nameBn": "তালানর",
+      "code": "N08",
+      "isMasterControl": false,
+      "modernityLevel": 63,
+      "sizeMultiplier": 1.0,
+      "specialty": "লোহা ও ভারী শিল্প",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-09",
+      "rank": 9,
+      "name": "Zoravia",
+      "nameBn": "জোরাভিয়া",
+      "code": "N09",
+      "isMasterControl": false,
+      "modernityLevel": 64,
+      "sizeMultiplier": 1.0,
+      "specialty": "মসলা ও খাদ্য প্রক্রিয়াজাতকরণ",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-10",
+      "rank": 10,
+      "name": "Bhanupur",
+      "nameBn": "ভানুপুর",
+      "code": "N10",
+      "isMasterControl": false,
+      "modernityLevel": 65,
+      "sizeMultiplier": 1.0,
+      "specialty": "হস্তশিল্প ও বয়ন",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-11",
+      "rank": 11,
+      "name": "Elorim",
+      "nameBn": "এলোরিম",
+      "code": "N11",
+      "isMasterControl": false,
+      "modernityLevel": 66,
+      "sizeMultiplier": 1.0,
+      "specialty": "বনজ সম্পদ ও কাঠ",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-12",
+      "rank": 12,
+      "name": "Calypsa",
+      "nameBn": "ক্যালিপসা",
+      "code": "N12",
+      "isMasterControl": false,
+      "modernityLevel": 67,
+      "sizeMultiplier": 1.0,
+      "specialty": "দ্বীপ-পর্যটন ও ফেরি",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-13",
+      "rank": 13,
+      "name": "Dhoron",
+      "nameBn": "ধরন",
+      "code": "N13",
+      "isMasterControl": false,
+      "modernityLevel": 68,
+      "sizeMultiplier": 1.0,
+      "specialty": "ধান ও নদী-সেচ",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-14",
+      "rank": 14,
+      "name": "Virelia",
+      "nameBn": "ভিরেলিয়া",
+      "code": "N14",
+      "isMasterControl": false,
+      "modernityLevel": 69,
+      "sizeMultiplier": 1.0,
+      "specialty": "ওষুধ ও বায়ো-ল্যাব",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-15",
+      "rank": 15,
+      "name": "Solaria",
+      "nameBn": "সোলারিয়া",
+      "code": "N15",
+      "isMasterControl": false,
+      "modernityLevel": 70,
+      "sizeMultiplier": 1.0,
+      "specialty": "মরু-সৌর খামার",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-16",
+      "rank": 16,
+      "name": "Meghraj",
+      "nameBn": "মেঘরাজ",
+      "code": "N16",
+      "isMasterControl": false,
+      "modernityLevel": 71,
+      "sizeMultiplier": 1.0,
+      "specialty": "জলবিদ্যুৎ ও বাঁধ",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-17",
+      "rank": 17,
+      "name": "Orinthia",
+      "nameBn": "অরিনথিয়া",
+      "code": "N17",
+      "isMasterControl": false,
+      "modernityLevel": 72,
+      "sizeMultiplier": 1.0,
+      "specialty": "পাখি অভয়ারণ্য ও ইকো-পার্ক",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-18",
+      "rank": 18,
+      "name": "Puranva",
+      "nameBn": "পুরানভা",
+      "code": "N18",
+      "isMasterControl": false,
+      "modernityLevel": 73,
+      "sizeMultiplier": 1.0,
+      "specialty": "প্রত্নতত্ত্ব ও জাদুঘর",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-19",
+      "rank": 19,
+      "name": "Nexora",
+      "nameBn": "নেক্সোরা",
+      "code": "N19",
+      "isMasterControl": false,
+      "modernityLevel": 74,
+      "sizeMultiplier": 1.0,
+      "specialty": "সফটওয়্যার ও ডেটা সেন্টার",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-20",
+      "rank": 20,
+      "name": "Samudrik",
+      "nameBn": "সামুদ্রিক",
+      "code": "N20",
+      "isMasterControl": false,
+      "modernityLevel": 75,
+      "sizeMultiplier": 1.0,
+      "specialty": "জাহাজ নির্মাণ ডক",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-21",
+      "rank": 21,
+      "name": "Halcyon",
+      "nameBn": "হ্যালসিয়ন",
+      "code": "N21",
+      "isMasterControl": false,
+      "modernityLevel": 76,
+      "sizeMultiplier": 1.0,
+      "specialty": "স্বাস্থ্যসেবা ও রিসোর্ট",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-22",
+      "rank": 22,
+      "name": "Kalyana",
+      "nameBn": "কল্যাণা",
+      "code": "N22",
+      "isMasterControl": false,
+      "modernityLevel": 77,
+      "sizeMultiplier": 1.0,
+      "specialty": "সমবায় ব্যাংক ও ক্ষুদ্রঋণ",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-23",
+      "rank": 23,
+      "name": "Brishti",
+      "nameBn": "বৃষ্টিদেশ",
+      "code": "N23",
+      "isMasterControl": false,
+      "modernityLevel": 78,
+      "sizeMultiplier": 1.0,
+      "specialty": "চা, বাঁশ ও বর্ষা-কৃষি",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-24",
+      "rank": 24,
+      "name": "Montara",
+      "nameBn": "মন্টারা",
+      "code": "N24",
+      "isMasterControl": false,
+      "modernityLevel": 79,
+      "sizeMultiplier": 1.0,
+      "specialty": "পাহাড়ি সুড়ঙ্গ ও রোপওয়ে",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-25",
+      "rank": 25,
+      "name": "Vayugram",
+      "nameBn": "বায়ুগ্রাম",
+      "code": "N25",
+      "isMasterControl": false,
+      "modernityLevel": 55,
+      "sizeMultiplier": 1.0,
+      "specialty": "বায়ুকল ও আবহাওয়া কেন্দ্র",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-26",
+      "rank": 26,
+      "name": "Alokpur",
+      "nameBn": "আলোকপুর",
+      "code": "N26",
+      "isMasterControl": false,
+      "modernityLevel": 56,
+      "sizeMultiplier": 1.0,
+      "specialty": "আলোকসজ্জা ও ইলেকট্রনিক্স",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-27",
+      "rank": 27,
+      "name": "Zephyra",
+      "nameBn": "জেফাইরা",
+      "code": "N27",
+      "isMasterControl": false,
+      "modernityLevel": 57,
+      "sizeMultiplier": 1.0,
+      "specialty": "পালতোলা নৌকা ও উপকূল",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-28",
+      "rank": 28,
+      "name": "Indralok",
+      "nameBn": "ইন্দ্রলোক",
+      "code": "N28",
+      "isMasterControl": false,
+      "modernityLevel": 58,
+      "sizeMultiplier": 1.0,
+      "specialty": "মহাকাশ পর্যবেক্ষণ",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-29",
+      "rank": 29,
+      "name": "Ravinda",
+      "nameBn": "রবিন্দা",
+      "code": "N29",
+      "isMasterControl": false,
+      "modernityLevel": 59,
+      "sizeMultiplier": 1.0,
+      "specialty": "চলচ্চিত্র ও সংস্কৃতি",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-30",
+      "rank": 30,
+      "name": "Tharovia",
+      "nameBn": "থারোভিয়া",
+      "code": "N30",
+      "isMasterControl": false,
+      "modernityLevel": 60,
+      "sizeMultiplier": 1.0,
+      "specialty": "খনিজ লবণ ও কাচ",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-31",
+      "rank": 31,
+      "name": "Nilgiri",
+      "nameBn": "নীলগিরি",
+      "code": "N31",
+      "isMasterControl": false,
+      "modernityLevel": 61,
+      "sizeMultiplier": 1.0,
+      "specialty": "ভেষজ ও পাহাড়ি বাগান",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-32",
+      "rank": 32,
+      "name": "Ostara",
+      "nameBn": "ওস্তারা",
+      "code": "N32",
+      "isMasterControl": false,
+      "modernityLevel": 62,
+      "sizeMultiplier": 1.0,
+      "specialty": "পুষ্পচাষ ও রপ্তানি",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-33",
+      "rank": 33,
+      "name": "Padmaban",
+      "nameBn": "পদ্মবন",
+      "code": "N33",
+      "isMasterControl": false,
+      "modernityLevel": 63,
+      "sizeMultiplier": 1.0,
+      "specialty": "জলাভূমি ও মধু সংগ্রহ",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-34",
+      "rank": 34,
+      "name": "Qorinth",
+      "nameBn": "করিন্থ",
+      "code": "N34",
+      "isMasterControl": false,
+      "modernityLevel": 64,
+      "sizeMultiplier": 1.0,
+      "specialty": "মার্বেল ও ভাস্কর্য",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-35",
+      "rank": 35,
+      "name": "Rupnagar",
+      "nameBn": "রূপনগর",
+      "code": "N35",
+      "isMasterControl": false,
+      "modernityLevel": 65,
+      "sizeMultiplier": 1.0,
+      "specialty": "রৌপ্য ও গহনা শিল্প",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-36",
+      "rank": 36,
+      "name": "Silvanor",
+      "nameBn": "সিলভানর",
+      "code": "N36",
+      "isMasterControl": false,
+      "modernityLevel": 66,
+      "sizeMultiplier": 1.0,
+      "specialty": "টেকসই বনায়ন",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-37",
+      "rank": 37,
+      "name": "Tapoban",
+      "nameBn": "তপোবন",
+      "code": "N37",
+      "isMasterControl": false,
+      "modernityLevel": 67,
+      "sizeMultiplier": 1.0,
+      "specialty": "শিক্ষা ও গবেষণা নগরী",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-38",
+      "rank": 38,
+      "name": "Udayan",
+      "nameBn": "উদয়ন",
+      "code": "N38",
+      "isMasterControl": false,
+      "modernityLevel": 68,
+      "sizeMultiplier": 1.0,
+      "specialty": "উদ্ভিদ উদ্যান ও বীজ ব্যাংক",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-39",
+      "rank": 39,
+      "name": "Varuna",
+      "nameBn": "বরুণা",
+      "code": "N39",
+      "isMasterControl": false,
+      "modernityLevel": 69,
+      "sizeMultiplier": 1.0,
+      "specialty": "গভীর সমুদ্র অনুসন্ধান",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-40",
+      "rank": 40,
+      "name": "Westoria",
+      "nameBn": "ওয়েস্টোরিয়া",
+      "code": "N40",
+      "isMasterControl": false,
+      "modernityLevel": 70,
+      "sizeMultiplier": 1.0,
+      "specialty": "রেল ও পণ্য করিডর",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-41",
+      "rank": 41,
+      "name": "Xandor",
+      "nameBn": "জ্যান্ডর",
+      "code": "N41",
+      "isMasterControl": false,
+      "modernityLevel": 71,
+      "sizeMultiplier": 1.0,
+      "specialty": "রোবটিক্স ও অটোমেশন",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-42",
+      "rank": 42,
+      "name": "Yamuna",
+      "nameBn": "যমুনাদেশ",
+      "code": "N42",
+      "isMasterControl": false,
+      "modernityLevel": 72,
+      "sizeMultiplier": 1.0,
+      "specialty": "নদী-বন্দর ও সার",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-43",
+      "rank": 43,
+      "name": "Zephiran",
+      "nameBn": "জেফিরান",
+      "code": "N43",
+      "isMasterControl": false,
+      "modernityLevel": 73,
+      "sizeMultiplier": 1.0,
+      "specialty": "লজিস্টিকস ও গুদাম",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-44",
+      "rank": 44,
+      "name": "Agnipath",
+      "nameBn": "অগ্নিপথ",
+      "code": "N44",
+      "isMasterControl": false,
+      "modernityLevel": 74,
+      "sizeMultiplier": 1.0,
+      "specialty": "ভূ-তাপীয় শক্তি",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-45",
+      "rank": 45,
+      "name": "Chandrapur",
+      "nameBn": "চন্দ্রপুর",
+      "code": "N45",
+      "isMasterControl": false,
+      "modernityLevel": 75,
+      "sizeMultiplier": 1.0,
+      "specialty": "মৃৎশিল্প ও টেরাকোটা",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-46",
+      "rank": 46,
+      "name": "Dipanjal",
+      "nameBn": "দীপাঞ্জল",
+      "code": "N46",
+      "isMasterControl": false,
+      "modernityLevel": 76,
+      "sizeMultiplier": 1.0,
+      "specialty": "নৌ-বাতিঘর ও উদ্ধার কেন্দ্র",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-47",
+      "rank": 47,
+      "name": "Eshania",
+      "nameBn": "ঈশানিয়া",
+      "code": "N47",
+      "isMasterControl": false,
+      "modernityLevel": 77,
+      "sizeMultiplier": 1.0,
+      "specialty": "সীমান্ত বাণিজ্য কেন্দ্র",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-48",
+      "rank": 48,
+      "name": "Phulbari",
+      "nameBn": "ফুলবাড়ি",
+      "code": "N48",
+      "isMasterControl": false,
+      "modernityLevel": 78,
+      "sizeMultiplier": 1.0,
+      "specialty": "ফল ও উদ্যানপালন",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-49",
+      "rank": 49,
+      "name": "Gaganpur",
+      "nameBn": "গগনপুর",
+      "code": "N49",
+      "isMasterControl": false,
+      "modernityLevel": 79,
+      "sizeMultiplier": 1.0,
+      "specialty": "ড্রোন ও কার্গো হাব",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-50",
+      "rank": 50,
+      "name": "Himachol",
+      "nameBn": "হিমাচল",
+      "code": "N50",
+      "isMasterControl": false,
+      "modernityLevel": 55,
+      "sizeMultiplier": 1.0,
+      "specialty": "হিমায়িত পানি ও পর্যটন",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    },
+    {
+      "id": "intl-51",
+      "rank": 51,
+      "name": "Janapad",
+      "nameBn": "জনপদ",
+      "code": "N51",
+      "isMasterControl": false,
+      "modernityLevel": 56,
+      "sizeMultiplier": 1.0,
+      "specialty": "ইউনিয়ন ও থানা মডেল প্রশাসন",
+      "tiers": [
+        "state",
+        "thana",
+        "union"
+      ]
+    }
+  ]
+}

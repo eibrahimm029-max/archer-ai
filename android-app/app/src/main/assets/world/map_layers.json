@@ -1,0 +1,2208 @@
+{
+  "layers": {
+    "bs-01": {
+      "trees": [
+        {
+          "id": "bs-t1",
+          "x": 140,
+          "y": 210,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "bs-b1",
+          "name": "সুর্য মেগা ব্রিজ",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "bs-c1",
+          "name": "কেন্দ্রীয় পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "bs-v1",
+          "name": "BS-01 মেট্রো জাহাজ",
+          "type": "ship",
+          "operatorRole": "Captain"
+        },
+        {
+          "id": "bs-v2",
+          "name": "BS-Air এয়ারবাস",
+          "type": "airplane",
+          "operatorRole": "Pilot"
+        }
+      ],
+      "shops": [
+        {
+          "id": "bs-s1",
+          "name": "BS সেন্ট্রাল মার্কেট",
+          "category": "market"
+        },
+        {
+          "id": "bs-s2",
+          "name": "BS টেক ও ইঞ্জিনিয়ারিং হাব",
+          "category": "engineering"
+        }
+      ],
+      "projects": []
+    },
+    "intl-02": {
+      "trees": [
+        {
+          "id": "intl-02-t1",
+          "x": 52,
+          "y": 82,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-02-b1",
+          "name": "অ্যারোনিয়া সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-02-c1",
+          "name": "অ্যারোনিয়া পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-02-v1",
+          "name": "অ্যারোনিয়া নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-02-s1",
+          "name": "অ্যারোনিয়া বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-03": {
+      "trees": [
+        {
+          "id": "intl-03-t1",
+          "x": 53,
+          "y": 83,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-03-b1",
+          "name": "ভেলোরা সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-03-c1",
+          "name": "ভেলোরা পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-03-v1",
+          "name": "ভেলোরা নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-03-s1",
+          "name": "ভেলোরা বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-04": {
+      "trees": [
+        {
+          "id": "intl-04-t1",
+          "x": 54,
+          "y": 84,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-04-b1",
+          "name": "সূর্যদেশ সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-04-c1",
+          "name": "সূর্যদেশ পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-04-v1",
+          "name": "সূর্যদেশ নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-04-s1",
+          "name": "সূর্যদেশ বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-05": {
+      "trees": [
+        {
+          "id": "intl-05-t1",
+          "x": 55,
+          "y": 85,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-05-b1",
+          "name": "মারিদিয়া সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-05-c1",
+          "name": "মারিদিয়া পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-05-v1",
+          "name": "মারিদিয়া নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-05-s1",
+          "name": "মারিদিয়া বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-06": {
+      "trees": [
+        {
+          "id": "intl-06-t1",
+          "x": 56,
+          "y": 86,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-06-b1",
+          "name": "কোরালিস সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-06-c1",
+          "name": "কোরালিস পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-06-v1",
+          "name": "কোরালিস নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-06-s1",
+          "name": "কোরালিস বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-07": {
+      "trees": [
+        {
+          "id": "intl-07-t1",
+          "x": 57,
+          "y": 87,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-07-b1",
+          "name": "নুভোরা সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-07-c1",
+          "name": "নুভোরা পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-07-v1",
+          "name": "নুভোরা নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-07-s1",
+          "name": "নুভোরা বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-08": {
+      "trees": [
+        {
+          "id": "intl-08-t1",
+          "x": 58,
+          "y": 88,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-08-b1",
+          "name": "তালানর সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-08-c1",
+          "name": "তালানর পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-08-v1",
+          "name": "তালানর নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-08-s1",
+          "name": "তালানর বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-09": {
+      "trees": [
+        {
+          "id": "intl-09-t1",
+          "x": 59,
+          "y": 89,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-09-b1",
+          "name": "জোরাভিয়া সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-09-c1",
+          "name": "জোরাভিয়া পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-09-v1",
+          "name": "জোরাভিয়া নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-09-s1",
+          "name": "জোরাভিয়া বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-10": {
+      "trees": [
+        {
+          "id": "intl-10-t1",
+          "x": 60,
+          "y": 90,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-10-b1",
+          "name": "ভানুপুর সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-10-c1",
+          "name": "ভানুপুর পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-10-v1",
+          "name": "ভানুপুর নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-10-s1",
+          "name": "ভানুপুর বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-11": {
+      "trees": [
+        {
+          "id": "intl-11-t1",
+          "x": 61,
+          "y": 91,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-11-b1",
+          "name": "এলোরিম সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-11-c1",
+          "name": "এলোরিম পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-11-v1",
+          "name": "এলোরিম নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-11-s1",
+          "name": "এলোরিম বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-12": {
+      "trees": [
+        {
+          "id": "intl-12-t1",
+          "x": 62,
+          "y": 92,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-12-b1",
+          "name": "ক্যালিপসা সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-12-c1",
+          "name": "ক্যালিপসা পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-12-v1",
+          "name": "ক্যালিপসা নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-12-s1",
+          "name": "ক্যালিপসা বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-13": {
+      "trees": [
+        {
+          "id": "intl-13-t1",
+          "x": 63,
+          "y": 93,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-13-b1",
+          "name": "ধরন সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-13-c1",
+          "name": "ধরন পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-13-v1",
+          "name": "ধরন নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-13-s1",
+          "name": "ধরন বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-14": {
+      "trees": [
+        {
+          "id": "intl-14-t1",
+          "x": 64,
+          "y": 94,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-14-b1",
+          "name": "ভিরেলিয়া সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-14-c1",
+          "name": "ভিরেলিয়া পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-14-v1",
+          "name": "ভিরেলিয়া নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-14-s1",
+          "name": "ভিরেলিয়া বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-15": {
+      "trees": [
+        {
+          "id": "intl-15-t1",
+          "x": 65,
+          "y": 95,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-15-b1",
+          "name": "সোলারিয়া সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-15-c1",
+          "name": "সোলারিয়া পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-15-v1",
+          "name": "সোলারিয়া নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-15-s1",
+          "name": "সোলারিয়া বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-16": {
+      "trees": [
+        {
+          "id": "intl-16-t1",
+          "x": 66,
+          "y": 96,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-16-b1",
+          "name": "মেঘরাজ সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-16-c1",
+          "name": "মেঘরাজ পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-16-v1",
+          "name": "মেঘরাজ নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-16-s1",
+          "name": "মেঘরাজ বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-17": {
+      "trees": [
+        {
+          "id": "intl-17-t1",
+          "x": 67,
+          "y": 97,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-17-b1",
+          "name": "অরিনথিয়া সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-17-c1",
+          "name": "অরিনথিয়া পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-17-v1",
+          "name": "অরিনথিয়া নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-17-s1",
+          "name": "অরিনথিয়া বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-18": {
+      "trees": [
+        {
+          "id": "intl-18-t1",
+          "x": 68,
+          "y": 98,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-18-b1",
+          "name": "পুরানভা সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-18-c1",
+          "name": "পুরানভা পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-18-v1",
+          "name": "পুরানভা নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-18-s1",
+          "name": "পুরানভা বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-19": {
+      "trees": [
+        {
+          "id": "intl-19-t1",
+          "x": 69,
+          "y": 99,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-19-b1",
+          "name": "নেক্সোরা সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-19-c1",
+          "name": "নেক্সোরা পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-19-v1",
+          "name": "নেক্সোরা নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-19-s1",
+          "name": "নেক্সোরা বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-20": {
+      "trees": [
+        {
+          "id": "intl-20-t1",
+          "x": 70,
+          "y": 100,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-20-b1",
+          "name": "সামুদ্রিক সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-20-c1",
+          "name": "সামুদ্রিক পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-20-v1",
+          "name": "সামুদ্রিক নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-20-s1",
+          "name": "সামুদ্রিক বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-21": {
+      "trees": [
+        {
+          "id": "intl-21-t1",
+          "x": 71,
+          "y": 101,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-21-b1",
+          "name": "হ্যালসিয়ন সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-21-c1",
+          "name": "হ্যালসিয়ন পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-21-v1",
+          "name": "হ্যালসিয়ন নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-21-s1",
+          "name": "হ্যালসিয়ন বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-22": {
+      "trees": [
+        {
+          "id": "intl-22-t1",
+          "x": 72,
+          "y": 102,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-22-b1",
+          "name": "কল্যাণা সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-22-c1",
+          "name": "কল্যাণা পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-22-v1",
+          "name": "কল্যাণা নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-22-s1",
+          "name": "কল্যাণা বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-23": {
+      "trees": [
+        {
+          "id": "intl-23-t1",
+          "x": 73,
+          "y": 103,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-23-b1",
+          "name": "বৃষ্টিদেশ সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-23-c1",
+          "name": "বৃষ্টিদেশ পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-23-v1",
+          "name": "বৃষ্টিদেশ নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-23-s1",
+          "name": "বৃষ্টিদেশ বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-24": {
+      "trees": [
+        {
+          "id": "intl-24-t1",
+          "x": 74,
+          "y": 104,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-24-b1",
+          "name": "মন্টারা সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-24-c1",
+          "name": "মন্টারা পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-24-v1",
+          "name": "মন্টারা নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-24-s1",
+          "name": "মন্টারা বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-25": {
+      "trees": [
+        {
+          "id": "intl-25-t1",
+          "x": 75,
+          "y": 105,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-25-b1",
+          "name": "বায়ুগ্রাম সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-25-c1",
+          "name": "বায়ুগ্রাম পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-25-v1",
+          "name": "বায়ুগ্রাম নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-25-s1",
+          "name": "বায়ুগ্রাম বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-26": {
+      "trees": [
+        {
+          "id": "intl-26-t1",
+          "x": 76,
+          "y": 106,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-26-b1",
+          "name": "আলোকপুর সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-26-c1",
+          "name": "আলোকপুর পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-26-v1",
+          "name": "আলোকপুর নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-26-s1",
+          "name": "আলোকপুর বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-27": {
+      "trees": [
+        {
+          "id": "intl-27-t1",
+          "x": 77,
+          "y": 107,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-27-b1",
+          "name": "জেফাইরা সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-27-c1",
+          "name": "জেফাইরা পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-27-v1",
+          "name": "জেফাইরা নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-27-s1",
+          "name": "জেফাইরা বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-28": {
+      "trees": [
+        {
+          "id": "intl-28-t1",
+          "x": 78,
+          "y": 108,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-28-b1",
+          "name": "ইন্দ্রলোক সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-28-c1",
+          "name": "ইন্দ্রলোক পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-28-v1",
+          "name": "ইন্দ্রলোক নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-28-s1",
+          "name": "ইন্দ্রলোক বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-29": {
+      "trees": [
+        {
+          "id": "intl-29-t1",
+          "x": 79,
+          "y": 109,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-29-b1",
+          "name": "রবিন্দা সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-29-c1",
+          "name": "রবিন্দা পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-29-v1",
+          "name": "রবিন্দা নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-29-s1",
+          "name": "রবিন্দা বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-30": {
+      "trees": [
+        {
+          "id": "intl-30-t1",
+          "x": 80,
+          "y": 110,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-30-b1",
+          "name": "থারোভিয়া সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-30-c1",
+          "name": "থারোভিয়া পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-30-v1",
+          "name": "থারোভিয়া নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-30-s1",
+          "name": "থারোভিয়া বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-31": {
+      "trees": [
+        {
+          "id": "intl-31-t1",
+          "x": 81,
+          "y": 111,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-31-b1",
+          "name": "নীলগিরি সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-31-c1",
+          "name": "নীলগিরি পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-31-v1",
+          "name": "নীলগিরি নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-31-s1",
+          "name": "নীলগিরি বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-32": {
+      "trees": [
+        {
+          "id": "intl-32-t1",
+          "x": 82,
+          "y": 112,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-32-b1",
+          "name": "ওস্তারা সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-32-c1",
+          "name": "ওস্তারা পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-32-v1",
+          "name": "ওস্তারা নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-32-s1",
+          "name": "ওস্তারা বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-33": {
+      "trees": [
+        {
+          "id": "intl-33-t1",
+          "x": 83,
+          "y": 113,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-33-b1",
+          "name": "পদ্মবন সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-33-c1",
+          "name": "পদ্মবন পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-33-v1",
+          "name": "পদ্মবন নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-33-s1",
+          "name": "পদ্মবন বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-34": {
+      "trees": [
+        {
+          "id": "intl-34-t1",
+          "x": 84,
+          "y": 114,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-34-b1",
+          "name": "করিন্থ সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-34-c1",
+          "name": "করিন্থ পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-34-v1",
+          "name": "করিন্থ নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-34-s1",
+          "name": "করিন্থ বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-35": {
+      "trees": [
+        {
+          "id": "intl-35-t1",
+          "x": 85,
+          "y": 115,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-35-b1",
+          "name": "রূপনগর সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-35-c1",
+          "name": "রূপনগর পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-35-v1",
+          "name": "রূপনগর নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-35-s1",
+          "name": "রূপনগর বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-36": {
+      "trees": [
+        {
+          "id": "intl-36-t1",
+          "x": 86,
+          "y": 116,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-36-b1",
+          "name": "সিলভানর সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-36-c1",
+          "name": "সিলভানর পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-36-v1",
+          "name": "সিলভানর নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-36-s1",
+          "name": "সিলভানর বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-37": {
+      "trees": [
+        {
+          "id": "intl-37-t1",
+          "x": 87,
+          "y": 117,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-37-b1",
+          "name": "তপোবন সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-37-c1",
+          "name": "তপোবন পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-37-v1",
+          "name": "তপোবন নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-37-s1",
+          "name": "তপোবন বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-38": {
+      "trees": [
+        {
+          "id": "intl-38-t1",
+          "x": 88,
+          "y": 118,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-38-b1",
+          "name": "উদয়ন সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-38-c1",
+          "name": "উদয়ন পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-38-v1",
+          "name": "উদয়ন নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-38-s1",
+          "name": "উদয়ন বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-39": {
+      "trees": [
+        {
+          "id": "intl-39-t1",
+          "x": 89,
+          "y": 119,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-39-b1",
+          "name": "বরুণা সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-39-c1",
+          "name": "বরুণা পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-39-v1",
+          "name": "বরুণা নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-39-s1",
+          "name": "বরুণা বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-40": {
+      "trees": [
+        {
+          "id": "intl-40-t1",
+          "x": 90,
+          "y": 120,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-40-b1",
+          "name": "ওয়েস্টোরিয়া সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-40-c1",
+          "name": "ওয়েস্টোরিয়া পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-40-v1",
+          "name": "ওয়েস্টোরিয়া নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-40-s1",
+          "name": "ওয়েস্টোরিয়া বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-41": {
+      "trees": [
+        {
+          "id": "intl-41-t1",
+          "x": 91,
+          "y": 121,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-41-b1",
+          "name": "জ্যান্ডর সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-41-c1",
+          "name": "জ্যান্ডর পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-41-v1",
+          "name": "জ্যান্ডর নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-41-s1",
+          "name": "জ্যান্ডর বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-42": {
+      "trees": [
+        {
+          "id": "intl-42-t1",
+          "x": 92,
+          "y": 122,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-42-b1",
+          "name": "যমুনাদেশ সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-42-c1",
+          "name": "যমুনাদেশ পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-42-v1",
+          "name": "যমুনাদেশ নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-42-s1",
+          "name": "যমুনাদেশ বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-43": {
+      "trees": [
+        {
+          "id": "intl-43-t1",
+          "x": 93,
+          "y": 123,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-43-b1",
+          "name": "জেফিরান সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-43-c1",
+          "name": "জেফিরান পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-43-v1",
+          "name": "জেফিরান নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-43-s1",
+          "name": "জেফিরান বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-44": {
+      "trees": [
+        {
+          "id": "intl-44-t1",
+          "x": 94,
+          "y": 124,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-44-b1",
+          "name": "অগ্নিপথ সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-44-c1",
+          "name": "অগ্নিপথ পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-44-v1",
+          "name": "অগ্নিপথ নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-44-s1",
+          "name": "অগ্নিপথ বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-45": {
+      "trees": [
+        {
+          "id": "intl-45-t1",
+          "x": 95,
+          "y": 125,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-45-b1",
+          "name": "চন্দ্রপুর সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-45-c1",
+          "name": "চন্দ্রপুর পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-45-v1",
+          "name": "চন্দ্রপুর নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-45-s1",
+          "name": "চন্দ্রপুর বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-46": {
+      "trees": [
+        {
+          "id": "intl-46-t1",
+          "x": 96,
+          "y": 126,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-46-b1",
+          "name": "দীপাঞ্জল সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-46-c1",
+          "name": "দীপাঞ্জল পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-46-v1",
+          "name": "দীপাঞ্জল নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-46-s1",
+          "name": "দীপাঞ্জল বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-47": {
+      "trees": [
+        {
+          "id": "intl-47-t1",
+          "x": 97,
+          "y": 127,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-47-b1",
+          "name": "ঈশানিয়া সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-47-c1",
+          "name": "ঈশানিয়া পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-47-v1",
+          "name": "ঈশানিয়া নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-47-s1",
+          "name": "ঈশানিয়া বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-48": {
+      "trees": [
+        {
+          "id": "intl-48-t1",
+          "x": 98,
+          "y": 128,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-48-b1",
+          "name": "ফুলবাড়ি সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-48-c1",
+          "name": "ফুলবাড়ি পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-48-v1",
+          "name": "ফুলবাড়ি নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-48-s1",
+          "name": "ফুলবাড়ি বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-49": {
+      "trees": [
+        {
+          "id": "intl-49-t1",
+          "x": 99,
+          "y": 129,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-49-b1",
+          "name": "গগনপুর সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-49-c1",
+          "name": "গগনপুর পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-49-v1",
+          "name": "গগনপুর নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-49-s1",
+          "name": "গগনপুর বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-50": {
+      "trees": [
+        {
+          "id": "intl-50-t1",
+          "x": 100,
+          "y": 130,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-50-b1",
+          "name": "হিমাচল সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-50-c1",
+          "name": "হিমাচল পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-50-v1",
+          "name": "হিমাচল নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-50-s1",
+          "name": "হিমাচল বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    },
+    "intl-51": {
+      "trees": [
+        {
+          "id": "intl-51-t1",
+          "x": 101,
+          "y": 131,
+          "canCut": true,
+          "canReplant": true
+        }
+      ],
+      "bridges": [
+        {
+          "id": "intl-51-b1",
+          "name": "জনপদ সেতু",
+          "type": "bridge",
+          "status": "active"
+        }
+      ],
+      "culverts": [
+        {
+          "id": "intl-51-c1",
+          "name": "জনপদ পুল",
+          "type": "culvert",
+          "status": "active"
+        }
+      ],
+      "vessels": [
+        {
+          "id": "intl-51-v1",
+          "name": "জনপদ নৌকা",
+          "type": "boat",
+          "operatorRole": "Boatman"
+        }
+      ],
+      "shops": [
+        {
+          "id": "intl-51-s1",
+          "name": "জনপদ বাজার",
+          "category": "shop"
+        }
+      ],
+      "projects": []
+    }
+  }
+}
