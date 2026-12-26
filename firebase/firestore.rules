@@ -1,0 +1,34 @@
+rules_version = '2';
+// Anything not allowed here is denied. Privileged writes come only from a trusted server.
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function active() { return request.auth != null && request.auth.token.get('suspended', false) != true; }
+    function mine(uid) { return active() && request.auth.uid == uid; }
+    function doc_(c, id) { return get(/databases/$(db)/documents/$(c)/$(id)).data; }
+
+    match /users/{uid} {
+      allow get: if mine(uid);
+      allow create: if mine(uid) && request.resource.data.keys().hasOnly(['displayName', 'language', 'requestedState']);
+      allow update: if mine(uid) && request.resource.data.diff(resource.data).affectedKeys()
+        .hasOnly(['displayName', 'language', 'requestedState']);
+    }
+    match /states/{id} { allow read: if active(); }
+    match /memberships/{uid} { allow get: if mine(uid); }
+    match /elections/{id} { allow read: if active(); }
+    match /candidacies/{id} {
+      allow read: if active() && (resource.data.status == 'approved' || resource.data.uid == request.auth.uid);
+      allow create: if active() && request.auth.token.email_verified == true
+        && request.resource.data.keys().hasOnly(['uid', 'electionId', 'status'])
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.status == 'pending'
+        && id == request.resource.data.electionId + '_' + request.auth.uid
+        && doc_('elections', request.resource.data.electionId).status == 'nominations'
+        && doc_('elections', request.resource.data.electionId).stateId == doc_('memberships', request.auth.uid).stateId;
+    }
+    // Votes are server-only so that an offline write can never be queued and replayed.
+    match /votes/{id} { allow get: if active() && resource.data.uid == request.auth.uid; }
+    match /ledger/{id} { allow read: if active() && resource.data.ownerUid == request.auth.uid; }
+    match /licenses/{id} { allow read: if active() && resource.data.ownerUid == request.auth.uid; }
+    match /audit/{id} { allow read, write: if false; }
+  }
+}

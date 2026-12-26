@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: suncity-backend
+    runtime: node
+    plan: starter # paid: a persistent disk is not available on free services
+    rootDir: backend
+    buildCommand: node --version
+    startCommand: node src/server.ts
+    healthCheckPath: /health
+    disk: { name: data, mountPath: /var/data, sizeGB: 1 }
+    envVars:
+      - { key: NODE_VERSION, value: "22" }
+      - { key: DATA_FILE, value: /var/data/suncity.json }
+      - { key: TOKEN_SECRET, generateValue: true }
+      - { key: ADMIN_TOKEN_SECRET, generateValue: true }
+      - { key: OWNER_EMAIL, sync: false }
+      - { key: OWNER_PASSWORD_HASH, sync: false }
+      - { key: OWNER_TOTP_SECRET, sync: false }
+      - { key: FIREBASE_PROJECT_ID, sync: false }
+      - { key: FIREBASE_SERVICE_ACCOUNT, sync: false }
