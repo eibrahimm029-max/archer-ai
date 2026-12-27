@@ -1,7 +1,6 @@
 package bs.suncity
 
 import com.google.firebase.auth.FirebaseAuth
-import com.google.firebase.firestore.FirebaseFirestore
 import com.google.firebase.firestore.SetOptions
 
 // Offline persistence is on by default. Only the user's own profile is written from the device.
@@ -32,7 +31,5 @@ object Cloud {
 
     fun signOut() {
         auth.signOut()
-        val db = FirebaseFirestore.getInstance()
-        db.terminate().addOnCompleteListener { db.clearPersistence() } // for shared phones
     }
 }

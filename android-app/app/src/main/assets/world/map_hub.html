@@ -21,7 +21,103 @@
     select { width:100%; background:#070d19; color:var(--text); border:1px solid #334155; border-radius:10px; padding:7px; font-size:12px; }
     .bar { display:flex; gap:6px; flex-wrap:wrap; align-items:center; justify-content:space-between; font-size:12px; }
     .move-pad { display:flex; gap:6px; }
-  </style>
+
+    .hud-top {
+      min-height:58px;
+      padding:9px 14px;
+      background:linear-gradient(110deg,rgba(8,20,39,.97),rgba(19,39,66,.96));
+      border-bottom:1px solid rgba(230,189,104,.32);
+      box-shadow:0 5px 25px rgba(0,0,0,.28);
+    }
+    .hud-top strong {
+      color:#f1cc80;
+      font-size:15px;
+      letter-spacing:1px;
+    }
+    .chip {
+      background:rgba(4,12,25,.85);
+      border-color:rgba(230,189,104,.25);
+      color:#e9d4a2;
+    }
+    .btn {
+      border-radius:13px;
+      border-color:rgba(148,163,184,.3);
+      background:rgba(15,32,55,.94);
+      box-shadow:0 4px 14px rgba(0,0,0,.22);
+      min-height:38px;
+    }
+    .btn.go {
+      background:linear-gradient(135deg,#f3d28c,#c99542);
+      color:#17243a;
+    }
+    .menu-trigger {
+      color:#f3d28c;
+      font-size:19px;
+      min-width:43px;
+      margin-left:5px;
+    }
+    .world-menu {
+      display:none;
+      position:fixed;
+      z-index:50;
+      top:65px;
+      right:12px;
+      width:215px;
+      padding:14px;
+      border:1px solid rgba(230,189,104,.4);
+      border-radius:17px;
+      background:linear-gradient(145deg,#172d49,#081426);
+      box-shadow:0 15px 40px rgba(0,0,0,.55);
+    }
+    .world-menu.visible { display:block; }
+    .menu-heading {
+      color:#f3d28c;
+      font-size:14px;
+      font-weight:800;
+      letter-spacing:1px;
+    }
+    .menu-caption {
+      color:#91a7c3;
+      font-size:9px;
+      margin:4px 0 12px;
+      letter-spacing:1.5px;
+    }
+    .menu-item {
+      display:block;
+      width:100%;
+      text-align:left;
+      padding:12px 10px;
+      color:#e2e8f0;
+      background:transparent;
+      border:0;
+      border-radius:9px;
+      font-size:13px;
+    }
+    .menu-item:active { background:#263d5b; }
+    .menu-divider {
+      height:1px;
+      background:#33465f;
+      margin:7px 0;
+    }
+    .logout-item { color:#ffaaa5; }
+    .drawer {
+      background:linear-gradient(110deg,rgba(8,20,39,.98),rgba(18,37,62,.97));
+      border-top:1px solid rgba(230,189,104,.3);
+      box-shadow:0 -8px 25px rgba(0,0,0,.24);
+    }
+    select {
+      border-color:rgba(230,189,104,.28);
+      min-height:38px;
+    }
+    @media(max-width:600px) {
+      .hud-top { padding:7px 9px; }
+      .chips { font-size:10px; }
+      .drawer { padding:8px; }
+      .bar { gap:5px; }
+      .move-pad { gap:3px; }
+      .move-pad .btn { padding:7px 9px; }
+    }
+\n  </style>
 </head>
 <body>
   <div class="hud-top">
@@ -51,7 +147,7 @@
         <button class="btn" onclick="stepPlayer(0,-24)">↑</button>
         <button class="btn" onclick="stepPlayer(0,24)">↓</button>
         <button class="btn" onclick="stepPlayer(24,0)">→</button>
-        <button class="btn go" onclick="claimAd()">+১ 🍫</button>
+
       </div>
     </div>
   </div>

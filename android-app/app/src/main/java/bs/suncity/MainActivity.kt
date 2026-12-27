@@ -5,15 +5,8 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
-import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
-import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.*
 import androidx.compose.runtime.*
-import androidx.compose.runtime.saveable.rememberSaveable
-import androidx.compose.ui.platform.LocalContext
 import bs.suncity.ui.LoginScreen
 import bs.suncity.ui.SunCityWorldHub
 import com.google.firebase.auth.FirebaseAuth
@@ -23,28 +16,29 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
 
         setContent {
-            var signedIn by rememberSaveable {
+            var signedIn by remember {
                 mutableStateOf(FirebaseAuth.getInstance().currentUser != null)
             }
-
             var showExit by remember { mutableStateOf(false) }
+            var showLogout by remember { mutableStateOf(false) }
 
             SideEffect {
-                requestedOrientation = if (signedIn) {
+                requestedOrientation = if (signedIn)
                     ActivityInfo.SCREEN_ORIENTATION_LANDSCAPE
-                } else {
+                else
                     ActivityInfo.SCREEN_ORIENTATION_PORTRAIT
-                }
             }
 
-            BackHandler(enabled = signedIn && !showExit) {
+            BackHandler(enabled = signedIn && !showExit && !showLogout) {
                 showExit = true
             }
 
             MaterialTheme(colorScheme = darkColorScheme()) {
                 Surface {
                     if (signedIn) {
-                        SunCityWorldHub()
+                        SunCityWorldHub(
+                            onLogoutRequest = { showLogout = true }
+                        )
                     } else {
                         LoginScreen(
                             onAuthenticated = {
@@ -53,13 +47,37 @@ class MainActivity : ComponentActivity() {
                         )
                     }
 
+                    if (showLogout) {
+                        AlertDialog(
+                            onDismissRequest = { showLogout = false },
+                            title = { Text("Logout from Sun City • BS?") },
+                            text = {
+                                Text("Are you sure you want to sign out? Your account and saved game data will not be deleted.")
+                            },
+                            confirmButton = {
+                                TextButton(onClick = {
+                                    Cloud.signOut()
+                                    showLogout = false
+                                    signedIn = false
+                                }) {
+                                    Text("Logout")
+                                }
+                            },
+                            dismissButton = {
+                                TextButton(onClick = {
+                                    showLogout = false
+                                }) {
+                                    Text("Cancel")
+                                }
+                            }
+                        )
+                    }
+
                     if (showExit) {
                         AlertDialog(
                             onDismissRequest = { showExit = false },
                             title = { Text("Leave Sun City • BS?") },
-                            text = {
-                                Text("Do you want to close the application?")
-                            },
+                            text = { Text("Do you want to close the application?") },
                             confirmButton = {
                                 TextButton(onClick = { finish() }) {
                                     Text("Exit")
