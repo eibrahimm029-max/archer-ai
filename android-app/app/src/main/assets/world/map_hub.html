@@ -58,7 +58,7 @@
   <script>
     const canvas = document.getElementById('mapCanvas');
     const ctx = canvas.getContext('2d');
-    const state = { nations: [], hierarchy: {}, nationIdx: 0, distIdx: 0, villIdx: 0, zoom: 1.0, camX: 0, camY: 0, px: 0, py: 0, choco: 0 };
+    const state = { nations: [], hierarchy: {}, layers: {}, nationIdx: 0, distIdx: 0, villIdx: 0, zoom: 1.0, camX: 0, camY: 0, px: 0, py: 0, choco: 0 };
     let dragging = false, lastX = 0, lastY = 0;
 
     function resize() {
@@ -126,6 +126,35 @@
       document.getElementById('choc').textContent = state.choco;
     }
 
+
+    function drawLayerItems(items, icon, color, cx, cy, r, startAngle) {
+      if (!Array.isArray(items)) return;
+
+      items.forEach((item, index) => {
+        const angle = startAngle + index * 0.8;
+        const radius = r * 0.48;
+        const x = cx + Math.cos(angle) * radius;
+        const y = cy + Math.sin(angle) * radius;
+
+        ctx.beginPath();
+        ctx.arc(x, y, 11, 0, Math.PI * 2);
+        ctx.fillStyle = color;
+        ctx.fill();
+        ctx.strokeStyle = '#ffffff';
+        ctx.lineWidth = 1;
+        ctx.stroke();
+
+        ctx.font = '14px system-ui';
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#ffffff';
+        ctx.fillText(icon, x, y + 5);
+
+        ctx.font = '10px system-ui';
+        ctx.fillStyle = '#f8fafc';
+        ctx.fillText(item.name || item.id || icon, x, y + 25);
+      });
+    }
+
     function draw() {
       const w = innerWidth, h = innerHeight;
       ctx.fillStyle = '#070d19';
@@ -157,6 +186,16 @@
           ctx.beginPath(); ctx.arc(cx + Math.cos(ang) * (r * 0.55), cy + Math.sin(ang) * (r * 0.55), 5, 0, Math.PI * 2); ctx.fill();
         }
 
+        // Real structures loaded from map_layers.json
+        const layer = state.layers[n.id] || {};
+
+        drawLayerItems(layer.trees, '🌳', '#15803d', cx, cy, r, 0);
+        drawLayerItems(layer.bridges, '🌉', '#2563eb', cx, cy, r, 1.2);
+        drawLayerItems(layer.culverts, '🌊', '#0891b2', cx, cy, r, 2.0);
+        drawLayerItems(layer.vessels, '🚢', '#7c3aed', cx, cy, r, 3.0);
+        drawLayerItems(layer.shops, '🏪', '#d97706', cx, cy, r, 4.0);
+        drawLayerItems(layer.projects, '🏗️', '#dc2626', cx, cy, r, 5.0);
+
         ctx.fillStyle = '#f8fafc';
         ctx.font = '12px system-ui';
         ctx.textAlign = 'center';
@@ -187,10 +226,18 @@
     document.getElementById('districtSelect').onchange = e => { state.distIdx = +e.target.value; state.villIdx = 0; populateVillages(); };
     document.getElementById('villageSelect').onchange = e => { state.villIdx = +e.target.value; focusCurrentArea(); };
 
-    Promise.all([fetch('nations.json'), fetch('world_hierarchy.json')])
-      .then(async ([nr, hr]) => {
+    Promise.all([
+      fetch('nations.json'),
+      fetch('world_hierarchy.json'),
+      fetch('map_layers.json')
+    ])
+      .then(async ([nr, hr, lr]) => {
+        if (!nr.ok || !hr.ok || !lr.ok) {
+          throw new Error('World asset loading failed');
+        }
         state.nations = (await nr.json()).nations || [];
         state.hierarchy = (await hr.json()).hierarchy || {};
+        state.layers = (await lr.json()).layers || {};
         populateSelectors();
         resize();
       })
