@@ -17,6 +17,7 @@ button{background:#142c49;color:#e6bd68;border:1px solid #e6bd68;border-radius:1
 </head>
 <body>
 <canvas id="planet"></canvas>
+<div id="render-status" style="position:absolute;top:100px;left:16px;color:#e6bd68;font-size:13px;z-index:10">INITIALIZING PLANET...</div>
 <div id="hud">
 <h2>SUN CITY • BS</h2>
 <small>PLANET WORLD ENGINE · PHASE 1</small>
@@ -29,7 +30,7 @@ button{background:#142c49;color:#e6bd68;border:1px solid #e6bd68;border-radius:1
 <script>
 const canvas=document.getElementById('planet');
 const gl=canvas.getContext('webgl',{antialias:true});
-if(!gl){document.getElementById('hud').innerHTML+=' <p>WebGL unavailable</p>';}
+if(!gl){document.getElementById("render-status").textContent="WEBGL UNAVAILABLE";document.getElementById('hud').innerHTML+=' <p>WebGL unavailable</p>';}
 else{
 const vertex=`
 attribute vec2 position;
@@ -68,14 +69,19 @@ gl_FragColor=vec4(color,1.);
 function shader(type,source){
 const s=gl.createShader(type);
 gl.shaderSource(s,source);gl.compileShader(s);
-if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw gl.getShaderInfoLog(s);
+if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){document.getElementById("render-status").textContent="SHADER ERROR: "+gl.getShaderInfoLog(s);throw gl.getShaderInfoLog(s);}
 return s;
 }
 const program=gl.createProgram();
 gl.attachShader(program,shader(gl.VERTEX_SHADER,vertex));
 gl.attachShader(program,shader(gl.FRAGMENT_SHADER,fragment));
 gl.linkProgram(program);
+if(!gl.getProgramParameter(program,gl.LINK_STATUS)){
+document.getElementById("render-status").textContent="LINK ERROR: "+gl.getProgramInfoLog(program);
+throw gl.getProgramInfoLog(program);
+}
 gl.useProgram(program);
+document.getElementById("render-status").textContent="WEBGL READY";
 const buffer=gl.createBuffer();
 gl.bindBuffer(gl.ARRAY_BUFFER,buffer);
 gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([
