@@ -1,0 +1,24 @@
+{
+  "engine": "SunCity Planet World Engine",
+  "version": "0.1.0",
+  "phase": 1,
+  "graphics": "hybrid",
+  "camera": "top",
+  "worldType": "original_fictional_planet",
+  "renderer": "webgl",
+  "features": {
+    "planetGlobe": true,
+    "smoothZoom": true,
+    "topCamera": true,
+    "terrainTransition": false,
+    "atmosphere": "planned",
+    "clouds": "planned",
+    "rocketSystem": "planned",
+    "spaceExploration": "planned"
+  },
+  "dataSources": {
+    "nations": "../nations.json",
+    "hierarchy": "../world_hierarchy.json",
+    "layers": "../map_layers.json"
+  }
+}
