@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=4,user-scalable=yes" />
+  <title>Sun City • BS Live Map</title>
+  <style>
+    :root { --bg:#070d19; --panel:#0f1a2e; --accent:#22c55e; --road:#94a3b8; --gold:#f59e0b; --text:#e2e8f0; }
+    * { box-sizing:border-box; font-family:system-ui,sans-serif; user-select:none; }
+    html,body { margin:0; padding:0; width:100%; height:100%; overflow:hidden; background:var(--bg); color:var(--text); }
+    .hud-top { position:fixed; top:0; left:0; right:0; z-index:20; display:flex; justify-content:space-between; align-items:center; padding:10px 12px; background:rgba(15,26,46,0.92); border-bottom:1px solid #1e293b; gap:8px; }
+    .chips { display:flex; gap:6px; flex-wrap:wrap; font-size:12px; }
+    .chip { background:#070d19; border:1px solid #334155; padding:5px 9px; border-radius:999px; }
+    #stage { position:fixed; inset:0; touch-action:none; }
+    canvas { width:100%; height:100%; display:block; }
+    .controls { position:fixed; right:12px; bottom:156px; z-index:20; display:flex; flex-direction:column; gap:8px; }
+    .btn { background:#1e293b; color:var(--text); border:1px solid #475569; border-radius:12px; padding:9px 12px; font-size:13px; cursor:pointer; }
+    .btn.go { background:var(--accent); color:#052e16; font-weight:700; border:none; }
+    .drawer { position:fixed; left:0; right:0; bottom:0; z-index:20; background:rgba(15,26,46,0.96); border-top:1px solid #334155; padding:10px 12px 14px; }
+    .selectors { display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; margin-bottom:8px; }
+    select { width:100%; background:#070d19; color:var(--text); border:1px solid #334155; border-radius:10px; padding:7px; font-size:12px; }
+    .bar { display:flex; gap:6px; flex-wrap:wrap; align-items:center; justify-content:space-between; font-size:12px; }
+    .move-pad { display:flex; gap:6px; }
+  </style>
+</head>
+<body>
+  <div class="hud-top">
+    <strong id="areaLabel">Sun City • BS</strong>
+    <div class="chips">
+      <span class="chip" id="zoomChip">Zoom 1.0x</span>
+      <span class="chip">🍫 <span id="choc">0</span></span>
+      <span class="chip">💠 1000</span>
+    </div>
+  </div>
+  <div id="stage"><canvas id="mapCanvas"></canvas></div>
+  <div class="controls">
+    <button class="btn" id="zoomIn">+</button>
+    <button class="btn" id="zoomOut">-</button>
+    <button class="btn go" id="centerBtn">আমার এরিয়া</button>
+  </div>
+  <div class="drawer">
+    <div class="selectors">
+      <select id="nationSelect"></select>
+      <select id="districtSelect"></select>
+      <select id="villageSelect"></select>
+    </div>
+    <div class="bar">
+      <span id="infoText">রাস্তা ধরে চলুন বা জেলা/গ্রাম বদলান</span>
+      <div class="move-pad">
+        <button class="btn" onclick="stepPlayer(-24,0)">←</button>
+        <button class="btn" onclick="stepPlayer(0,-24)">↑</button>
+        <button class="btn" onclick="stepPlayer(0,24)">↓</button>
+        <button class="btn" onclick="stepPlayer(24,0)">→</button>
+        <button class="btn go" onclick="claimAd()">+১ 🍫</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    const canvas = document.getElementById('mapCanvas');
+    const ctx = canvas.getContext('2d');
+    const state = { nations: [], hierarchy: {}, nationIdx: 0, distIdx: 0, villIdx: 0, zoom: 1.0, camX: 0, camY: 0, px: 0, py: 0, choco: 0 };
+    let dragging = false, lastX = 0, lastY = 0;
+
+    function resize() {
+      const dpr = window.devicePixelRatio || 1;
+      canvas.width = innerWidth * dpr;
+      canvas.height = innerHeight * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      draw();
+    }
+
+    function currentNation() { return state.nations[state.nationIdx] || { id: 'bs-01', name: 'Sun City • BS', isMasterControl: true }; }
+    function currentDistricts() { return (state.hierarchy[currentNation().id]?.districts) || []; }
+    function currentDistrict() { return currentDistricts()[state.distIdx] || null; }
+    function currentVillages() { return currentDistrict()?.villages || []; }
+
+    function populateSelectors() {
+      const nSel = document.getElementById('nationSelect');
+      nSel.innerHTML = state.nations.map((n, i) => `<option value="${i}">${n.rank || i+1}. ${n.nameBn || n.name}</option>`).join('');
+      nSel.value = state.nationIdx;
+      populateDistricts();
+    }
+
+    function populateDistricts() {
+      const dists = currentDistricts();
+      const dSel = document.getElementById('districtSelect');
+      dSel.innerHTML = dists.map((d, i) => `<option value="${i}">${d.name}</option>`).join('');
+      dSel.value = Math.min(state.distIdx, Math.max(0, dists.length - 1));
+      populateVillages();
+    }
+
+    function populateVillages() {
+      const vills = currentVillages();
+      const vSel = document.getElementById('villageSelect');
+      vSel.innerHTML = vills.map((v, i) => `<option value="${i}">${v.name}</option>`).join('');
+      vSel.value = Math.min(state.villIdx, Math.max(0, vills.length - 1));
+      focusCurrentArea();
+    }
+
+    function focusCurrentArea() {
+      const n = currentNation();
+      const d = currentDistrict();
+      const v = currentVillages()[state.villIdx];
+      state.camX = (state.nationIdx % 8) * 260;
+      state.camY = Math.floor(state.nationIdx / 8) * 220;
+      state.px = state.camX + (state.distIdx - 5) * 28;
+      state.py = state.camY + (state.villIdx - 2) * 24;
+      document.getElementById('areaLabel').textContent = `${n.nameBn || n.name}`;
+      document.getElementById('infoText').textContent = `${d?.thana || 'থানা'} • ${v?.name || 'গ্রাম'} • পোর্টাল: ${state.hierarchy[n.id]?.portalUrl || 'portal://bs.suncity.bs'}`;
+      draw();
+    }
+
+    function stepPlayer(dx, dy) {
+      const maxRadius = 220;
+      const nx = state.px + dx, ny = state.py + dy;
+      if (Math.hypot(nx - state.camX, ny - state.camY) <= maxRadius) {
+        state.px = nx; state.py = ny;
+        draw();
+      } else {
+        document.getElementById('infoText').textContent = 'আপনার বর্তমান এরিয়ার সীমা শেষ — জেলা বা রাষ্ট্র বদলান';
+      }
+    }
+
+    function claimAd() {
+      state.choco += 1;
+      document.getElementById('choc').textContent = state.choco;
+    }
+
+    function draw() {
+      const w = innerWidth, h = innerHeight;
+      ctx.fillStyle = '#070d19';
+      ctx.fillRect(0, 0, w, h);
+      ctx.save();
+      ctx.translate(w / 2, h / 2);
+      ctx.scale(state.zoom, state.zoom);
+      ctx.translate(-state.camX, -state.camY);
+
+      state.nations.forEach((n, i) => {
+        const cx = (i % 8) * 260, cy = Math.floor(i / 8) * 220;
+        const r = n.isMasterControl ? 115 : 72;
+        ctx.beginPath();
+        ctx.arc(cx, cy, r, 0, Math.PI * 2);
+        ctx.fillStyle = n.isMasterControl ? 'rgba(34,197,94,0.22)' : 'rgba(30,58,138,0.35)';
+        ctx.fill();
+        ctx.lineWidth = i === state.nationIdx ? 3 : 1.2;
+        ctx.strokeStyle = n.isMasterControl ? '#22c55e' : '#60a5fa';
+        ctx.stroke();
+
+        // Roads & trees inside area
+        ctx.strokeStyle = '#94a3b8';
+        ctx.lineWidth = 2;
+        ctx.beginPath(); ctx.moveTo(cx - r + 10, cy); ctx.lineTo(cx + r - 10, cy); ctx.moveTo(cx, cy - r + 10); ctx.lineTo(cx, cy + r - 10); ctx.stroke();
+
+        ctx.fillStyle = '#4ade80';
+        for (let t = 0; t < 6; t++) {
+          const ang = (t / 6) * Math.PI * 2;
+          ctx.beginPath(); ctx.arc(cx + Math.cos(ang) * (r * 0.55), cy + Math.sin(ang) * (r * 0.55), 5, 0, Math.PI * 2); ctx.fill();
+        }
+
+        ctx.fillStyle = '#f8fafc';
+        ctx.font = '12px system-ui';
+        ctx.textAlign = 'center';
+        ctx.fillText(n.nameBn || n.name, cx, cy - r - 8);
+      });
+
+      // Player marker
+      ctx.beginPath(); ctx.arc(state.px, state.py, 9, 0, Math.PI * 2);
+      ctx.fillStyle = '#f59e0b'; ctx.fill();
+      ctx.lineWidth = 2; ctx.strokeStyle = '#fff'; ctx.stroke();
+      ctx.restore();
+      document.getElementById('zoomChip').textContent = `Zoom ${state.zoom.toFixed(1)}x`;
+    }
+
+    canvas.addEventListener('pointerdown', e => { dragging = true; lastX = e.clientX; lastY = e.clientY; });
+    addEventListener('pointermove', e => {
+      if (!dragging) return;
+      state.camX -= (e.clientX - lastX) / state.zoom;
+      state.camY -= (e.clientY - lastY) / state.zoom;
+      lastX = e.clientX; lastY = e.clientY;
+      draw();
+    });
+    addEventListener('pointerup', () => dragging = false);
+    document.getElementById('zoomIn').onclick = () => { state.zoom = Math.min(2.6, state.zoom + 0.25); draw(); };
+    document.getElementById('zoomOut').onclick = () => { state.zoom = Math.max(0.4, state.zoom - 0.25); draw(); };
+    document.getElementById('centerBtn').onclick = focusCurrentArea;
+    document.getElementById('nationSelect').onchange = e => { state.nationIdx = +e.target.value; state.distIdx = 0; state.villIdx = 0; populateDistricts(); };
+    document.getElementById('districtSelect').onchange = e => { state.distIdx = +e.target.value; state.villIdx = 0; populateVillages(); };
+    document.getElementById('villageSelect').onchange = e => { state.villIdx = +e.target.value; focusCurrentArea(); };
+
+    Promise.all([fetch('nations.json'), fetch('world_hierarchy.json')])
+      .then(async ([nr, hr]) => {
+        state.nations = (await nr.json()).nations || [];
+        state.hierarchy = (await hr.json()).hierarchy || {};
+        populateSelectors();
+        resize();
+      })
+      .catch(() => {
+        state.nations = [{ id: 'bs-01', rank: 1, name: 'Sun City • BS', nameBn: 'Sun City • BS', isMasterControl: true }];
+        populateSelectors();
+        resize();
+      });
+    addEventListener('resize', resize);
+  </script>
+</body>
+</html>
